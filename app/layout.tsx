@@ -10,7 +10,7 @@ const grotesk = Schibsted_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://micky-portfolio-1.vercel.app"),
+  metadataBase: new URL("https://mickythana.vercel.app"),
   title: {
     default: "Micky Thanawarothon | Founder, strategist, investor, engineer",
     template: "%s | Micky Thanawarothon",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Micky Thanawarothon",
     description: "Founder, strategist, investor, engineer.",
-    url: "https://micky-portfolio-1.vercel.app",
+    url: "https://mickythana.vercel.app",
     siteName: "Micky Thanawarothon",
     locale: "en_GB",
     type: "website",
